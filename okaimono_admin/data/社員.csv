@@ -1,0 +1,6 @@
+﻿ID社員,社員名,部署,役職,電話番号,Email,性別,世代,フラグ,作成日時,編集日時,初期入力者Email,最終編集者Email,詳細メモ
+STAFF001,宇田稔,営業部,係長,090-0000-0001,staff1@example.com,男性,20代,通常,2026-03-19 12:07:25,2026-03-20 13:17:39,admin@example.com,admin@example.com,若手の筆頭株です！！
+STAFF002,社員2,総務部,部長,090-0000-0002,staff2@example.com,女性,20代,通常,2026-03-19 12:07:25,2026-03-19 12:07:25,admin@example.com,admin@example.com,テスト用の詳細メモです。
+STAFF003,社員3,店舗運営部,一般,090-0000-0003,staff3@example.com,女性,50代以上,通常,2026-03-19 12:07:25,2026-03-19 12:07:25,admin@example.com,admin@example.com,テスト用の詳細メモです。
+STAFF004,社員4,営業部,部長,090-0000-0004,staff4@example.com,男性,20代,通常,2026-03-19 12:07:25,2026-03-19 12:07:25,admin@example.com,admin@example.com,テスト用の詳細メモです。
+STAFF005,社員5,総務部,課長,090-0000-0005,staff5@example.com,男性,20代,通常,2026-03-19 12:07:25,2026-03-19 12:07:25,admin@example.com,admin@example.com,テスト用の詳細メモです。
