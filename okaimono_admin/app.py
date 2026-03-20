@@ -2,6 +2,18 @@
 import streamlit as st
 import pandas as pd
 import os
+import time
+
+# スプラッシュスクリーンの設定
+placeholder = st.empty()
+with placeholder.container():
+    st.markdown("<h1 style='text-align: center;'>🛒 お買い物モデル管理アプリ (V4)</h1>", unsafe_allow_html=True)
+    st.markdown("<p style='text-align: center;'>データを読み込んでいます...</p>", unsafe_allow_html=True)
+    progress_bar = st.progress(0)
+    for i in range(100):
+        time.sleep(0.01)  # 読み込みのシミュレーション
+        progress_bar.progress(i + 1)
+placeholder.empty()
 
 st.set_page_config(
     page_title="お買い物モデル管理アプリ",
@@ -9,7 +21,8 @@ st.set_page_config(
     layout="wide",
 )
 
-st.title("🛒 お買い物モデル管理アプリ (V2)")
+st.title("🛒✨ お買い物モデル管理アプリ (V4)")
+
 st.markdown("""
 ### ようこそ、お買い物モデル管理システムへ！
 このアプリでは、店舗の売上データ、顧客データ、商品在庫をリアルタイムに可視化し、分析することができます。
