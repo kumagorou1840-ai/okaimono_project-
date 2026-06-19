@@ -55,7 +55,7 @@ st.subheader("📋 取引明細一覧")
 # 表示用カラムの選定（スッキリと整理）
 # 「注文」と「商品」を繋ぐ中間テーブルとしての本領発揮
 display_cols = [
-    "ID注文", "注文日", "顧客名", "社員名", "商品名", "単価_details", "個数", "売上"
+    "ID注文", "注文日", "顧客名", "社員名", "商品名", "単価", "個数", "売上"
 ]
 # 実際のカラム名に合わせて調整
 available_cols = [c for c in display_cols if c in filtered_df.columns]

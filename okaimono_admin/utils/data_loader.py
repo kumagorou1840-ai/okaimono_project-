@@ -63,8 +63,8 @@ def get_merged_orders():
         # 注文詳細の '小計' がある場合はそれを使う。ない場合は 単価 * 個数
         if "小計" in merged.columns:
             merged["売上"] = merged["小計"]
-        elif "単価_details" in merged.columns and "個数" in merged.columns:
-            merged["売上"] = merged["単価_details"] * merged["個数"]
+        elif "単価" in merged.columns and "個数" in merged.columns:
+            merged["売上"] = merged["単価"] * merged["個数"]
     else:
         # 注文詳細がない場合、注文.csvの ' 合計金額' (スペース付き) を使う
         # カラム名のリストから、'合計金額' を含むものを探す
